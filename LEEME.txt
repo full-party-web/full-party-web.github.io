@@ -1,22 +1,14 @@
-FULL PARTY — Sitio web actualizado
+FULL PARTY — SITIO WEB
 
-Cambios de esta versión:
-- Diseño visual más minimalista, con menos efectos y mayor limpieza visual.
-- Se mantiene el título principal: ¿Ready to Party?
-- Se conserva el texto: Cada evento es una experiencia, cada momento una historia.
-- Se eliminó el botón secundario “Conoce FULL PARTY”.
-- Se eliminaron los textos informativos solicitados en Próximos eventos y Galería.
-- La Galería conserva únicamente el apartado FULL PARTY.
-
-Contenido:
+Contenido del paquete:
 - index.html: página principal.
-- assets/: logotipos e imágenes de marca.
+- assets/full-party-logo.webp: nuevo logo oficial utilizado en todos los espacios de marca.
 
-Canales oficiales configurados:
-- Instagram: https://www.instagram.com/fullp.ec/
-- WhatsApp: https://wa.me/593968849194
+PUBLICAR EN GITHUB PAGES
+1. Descomprime este archivo.
+2. Abre la carpeta full_party_web.
+3. En tu repositorio GitHub, reemplaza el index.html y la carpeta assets por los de esta versión.
+4. Conserva la configuración de GitHub Pages: rama main y carpeta /(root).
+5. Guarda los cambios (Commit changes) y espera a que GitHub Pages publique la actualización.
 
-Publicación con GitHub Pages:
-1. Sube index.html y la carpeta assets completa al repositorio.
-2. En Settings > Pages, selecciona Deploy from a branch, rama main y carpeta /(root).
-3. Guarda y espera a que GitHub Pages publique los cambios.
+La página usa el logo nuevo en formato WebP con transparencia, fuentes del sistema y sin imágenes externas pesadas.
