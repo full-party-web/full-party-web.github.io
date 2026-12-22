@@ -27,13 +27,13 @@
     .hero-inner{position:relative;z-index:1;max-width:720px;padding:86px 0}
     .eyebrow,.kicker{color:var(--aqua);font-size:.72rem;font-weight:750;letter-spacing:.2em;text-transform:uppercase}
     .hero-inner>.eyebrow{animation:rise-in .8s .08s both}
-    .hero-logo{display:block;width:clamp(90px,11vw,132px);height:auto;margin:0 0 18px;filter:drop-shadow(0 8px 24px rgba(168,85,247,.3));animation:logo-float 5s ease-in-out infinite, rise-in .9s .18s both}
+    .hero-logo{display:block;width:clamp(88px,9vw,116px);height:auto;max-height:116px;object-fit:contain;margin:0 0 30px;position:relative;z-index:2;filter:drop-shadow(0 8px 24px rgba(168,85,247,.3));animation:logo-float 6s ease-in-out infinite, rise-in .9s .18s both}
     h1{font-size:clamp(3.5rem,9vw,6.8rem);line-height:.94;letter-spacing:-.075em;margin:14px 0 20px;font-weight:850;animation:rise-in .9s .28s both}
     h1 span{background:linear-gradient(100deg,#c084fc 5%,#a855f7 48%,#48e6d0 100%);background-size:200% auto;color:transparent;background-clip:text;-webkit-background-clip:text;animation:title-shimmer 7s ease-in-out infinite}
     .hero p{max-width:540px;margin:0;color:#ded7e8;font-size:1.1rem;animation:rise-in .9s .42s both}
     .hero .button{animation:rise-in .9s .56s both}
     @keyframes rise-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-    @keyframes logo-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-11px) rotate(2deg)}}
+    @keyframes logo-float{0%,100%{transform:translate3d(0,0,0) rotate(-1deg)}50%{transform:translate3d(0,-6px,0) rotate(1deg)}}
     @keyframes hero-atmosphere{from{background-position:0% 50%}to{background-position:100% 50%}}
     @keyframes hero-glow{from{opacity:.55;scale:.88}to{opacity:1;scale:1.12}}
     @keyframes hero-orbit{from{rotate:0deg}to{rotate:360deg}}
@@ -74,7 +74,7 @@
       .menu{display:block}
       .navlinks{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 20px 22px;background:#100d16;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:16px}
       .navlinks.open{display:flex}
-      .hero{min-height:500px}.hero-inner{padding:68px 0}.hero:after{right:-190px}
+      .hero{min-height:540px}.hero-inner{padding:64px 0 72px}.hero-logo{width:88px;max-height:88px;margin-bottom:26px}.hero:after{right:-190px}
       .section{padding:58px 0}.section-heading{display:block}.section-note{margin-top:12px}
       .empty{align-items:flex-start;flex-direction:column}.empty-label{align-items:flex-start}
       .brand-grid{grid-template-columns:1fr}.brand-logo{width:82px;height:82px;grid-row:1}
